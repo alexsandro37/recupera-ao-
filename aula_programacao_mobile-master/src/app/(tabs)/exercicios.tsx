@@ -1,6 +1,7 @@
 import Atividade1 from "@/components/Atividade1";
 import Atividade2 from "@/components/Atividade2";
 import AtividadeFrutas from "@/components/AtividadeFrutas";
+import AbrirProdutos from "@/components/AbrirProdutos";
 import Exercicio1 from "@/components/Exercicio1";
 import Exercicio2 from "@/components/Exercicio2";
 import Exercicio3 from "@/components/Exercicio3";
@@ -24,6 +25,7 @@ const EXERCICIOS = [
     { nome: 'Exercício 4.4', Componente: Exercicio4_4 },
     { nome: 'Atividade 1', Componente: Atividade1 },
     { nome: 'Etapa 2 - Frutas', Componente: AtividadeFrutas },
+    { nome: 'Etapa 3 - Produtos', Componente: AbrirProdutos },
     { nome: 'Atividade 2', Componente: Atividade2 },
     { nome: 'Exercicio 6', Componente: Exercicio6 }
 ];

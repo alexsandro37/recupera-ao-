@@ -5,13 +5,23 @@ export default function RootLayout() {
     <Stack>
       <Stack.Screen
         name="(tabs)"
-        options={{ headerShown: false,  }}
+        options={{ headerShown: false }}
       />
 
       <Stack.Screen
         name="exemploTela"
-        options={{ title: 'Exemplo Tela' }}
+        options={{ title: "Exemplo Tela" }}
+      />
+
+      <Stack.Screen
+        name="produtos"
+        options={{ title: "Produtos" }}
+      />
+
+      <Stack.Screen
+        name="confirmacao"
+        options={{ title: "Confirmação" }}
       />
     </Stack>
-  )
+  );
 }
